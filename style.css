@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    font-size: 16px;
+}
+  .cabecalho{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+    background-color: #f8f8f8;
+}
+.cabecalho-imagem{
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+}
+.cabecalho-menu{
+    display: flex;
+    gap: 40px;
+}
+.cabecalho-menu-item{
+    font-family: "Inter", sans-serif;
+    color: #a1d6f5;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.conteudo{
+    border-top: 0.4px solid #f8f8f8;
+    border-bottom: 0.4px solid #f8f8f8;
+    padding: 40px 0;
+}
+.conteudo-principal{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.conteudo-principal-escrito{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 400px;
+}
+.conteudo-principal-escrito-titulo{
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;
+    font-size: 36px;
+    font-weight: bold;
+}
+.conteudo-principal-escrito-subtitulo{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #f8f8f8;
+} 
+.conteudo-principal-escrito-botao{
+    background-color: #f8f8f8;
+    width: 200px;
+    height: 60px;
+    box-shadow: 8px 10px 8px  rgba(red, green, blue, alpha);
+    border-radius: 20px;
+    padding: 12px;
+    color: #000000;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.conteudo-principal-escrito-botao:hover{
+    background-color: #a1d6f5;
+    color: #f8f8f8;
+    transition: 0.4s ease;
+}
+.conteudo-principal-imagem{
+    width: 500px;
+    border-radius: 20px;
+    box-shadow: 80px 100px 80px  rgba(red, green, blue, alpha);
+}
+.conteudo-principal-imagem:hover{
+    transform: scale(1.05);
+    transition: 0.6s ease;
+}
+.conteudo-secundario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+    margin-top: 48px;
+}
+.conteudo-secundario-titulo{
+    border-top: #f8f8f8 solid 0.4px;
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;
+    padding-top: 48px;
+    margin-bottom: 16px;
+    font-size: 36px;
+    font-weight: bold;
+}
+.conteudo-secundario-paragrafo{
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;
+    font-size: 20px;
+}
+.rodape{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.rodape-imagem{
+    width: 150px;
+    height: auto;
+}
+.conteudo-tecnologia{
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 40px 0;
+    border-bottom: #f8f8f8 solid 0.4px;
+}
+.conteudo-tecnologia-secao{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1000px;
+    align-items: center;
+}
+.conteudo-tecnologia-titulo{
+    font-size: 36px;
+    font-weight: bold;
+    height: 60PX;
+}
+.conteudo-tecnologia-paragrafo{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #f8f8f8;
+    text-align: center;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+.conteudo-tecnologia-botao{
+    background-color: #f8f8f8;
+    width: 200px;
+    height: 60px;
+    box-shadow: 8px 10px 8px  rgba(red, green, blue, alpha);
+    border-radius: 20px;
+    padding: 12px;
+    color: #000000;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.conteudo-tecnologia-botao:hover{
+    background-color: #a1d6f5;
+    color: #f8f8f8;
+    transition: 0.4s ease;
+}
+.conteudo-beneficios-main{
+    border-top: #f8f8f8 solid 0.4px;
+    border-bottom: #f8f8f8 solid 0.4px;
+    padding: 40px 0;
+}
+.container-beneficios {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: #f8f8f8;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container-beneficios:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); 
+    transition: 0.4s ease;
+}
+.titulo-beneficios {
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;             
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.conteudo-beneficios {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.conteudo-beneficios > div {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center; 
+}
+.conteudo-beneficio-titulo {
+    font-family: "Inter", sans-serif;
+    color: #a1d6f5;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.conteudo-beneficio-paragrafo {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    font-weight: 300;
+    color: #666;
+    line-height: 1.5;
+}
+.conteudo-beneficio-sub {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #f8f8f8;
+    text-align: center;
+    padding-bottom: 80px;
+    width: 1200px;
+    margin: 0 auto;
+}
+.conteudo-beneficio-sub2 {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #f8f8f8;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 40px;
+    width: 1200px;
+    margin: 0 auto;
+}
+.conteudo-sobre-secao{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1000px;
+    align-items: center;
+}
+.conteudo-sobre{
+    border-bottom: #f8f8f8 solid 0.4px;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.conteudo-sobre-titulo{
+    font-family: "Inter", sans-serif;
+    color: #f8f8f8;             
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.conteudo-sobre-paragrafo{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #f8f8f8;
+    text-align: center;
+    max-width: 800px;
+}
+.conteudo-sobre-paragrafo-sub{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #f8f8f8;
+    text-align: center;
+    max-width: 800px;
+    padding-bottom: 40px;
+}
+.insta-secao {
+    padding: 60px 20px;
+    background-color: #f8f8f8;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+.titulo-insta {
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #a1d6f5;
+}
+.subtitulo-insta {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 40px;
+    text-transform: lowercase;
+}
+.insta-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.insta-card {
+    position: relative;
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 280px;
+    max-width: 350px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    cursor: default;
+}
+.insta-media {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+}
+.insta-card:hover .insta-media {
+    transform: scale(1.08);
+}
+.insta-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.insta-overlay span {
+    color: #fff;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+}
+.insta-card:hover .insta-overlay {
+    opacity: 1;
+}
