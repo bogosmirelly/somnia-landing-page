@@ -6,7 +6,8 @@
 
 ## ✨ Demonstração
 
-Aqui está o feed dinâmico funcionando com suporte a vídeo e imagens:
+Aqui está o feed dinâmico funcionando com suporte a vídeo:
+![somnia](https://github.com/user-attachments/assets/ebd7356d-4d28-4485-a1a2-6cfd44a49ce7)
 
 
 ## 🚀 Destaques Técnicos
